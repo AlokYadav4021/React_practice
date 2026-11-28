@@ -3,6 +3,7 @@ import "./Cards.css"
 function Cards() {
   let arr = [
     {
+      id:1,
       img:logo ,
       Tag: "Technology",
       Title: "Future of Technology",
@@ -16,7 +17,7 @@ function Cards() {
       <div className="cardsParent">
         {arr.map((val) => {
           return (
-            <div className="Cards">
+            <div className="Cards" key={val.id}>
               <img src={val.img} alt="" />
               <h5>{val.Tag}</h5>
               <h6>{val.Title}</h6>

@@ -53,7 +53,7 @@
   background: linear-gradient(to right,#77530a,#ffd277,#77530a,#77530a,#ffd277,#77530a);
   background-size: 250%;
   background-position: left;
-  color: #ffd277;
+  color: white;
   position: relative;
   display: flex;
   align-items: center;
@@ -62,11 +62,11 @@
   transition-duration: 1s;
   overflow: hidden;
   margin: 0 0 5px 0;
+  font-weight: 600;
 }
 
 .Btn::before {
   position: absolute;
-  content: "SUBSCRIBE";
   color: #ffd277;
   display: flex;
   align-items: center;

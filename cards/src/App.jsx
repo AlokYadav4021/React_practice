@@ -1,11 +1,11 @@
 import React from "react";
 import Cards from "./cards";
-import "./App.css"
-
+import "./App.css";
+import Ccards from "./ccards";
 function App() {
   return (
     <>
-      <div className="Parent">
+      {/* <div className="Parent">
         <Cards />
         <Cards />
         <Cards />
@@ -14,7 +14,8 @@ function App() {
         <Cards />
         <Cards />
         <Cards />
-      </div>
+      </div> */}
+        <Ccards/>
     </>
   );
 }
