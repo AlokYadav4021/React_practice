@@ -4,6 +4,8 @@ import "./App.css";
 import Ccards from "./ccards";
 import StateEx from "./state/stateex";
 import Stateasssig from "./state/Stateassig";
+// import ClassStat from "./state/calssstate";
+import Calc from "./state/calc";
 function App() {
   return (
     <>
@@ -25,7 +27,7 @@ function App() {
         link={"https://www.instagram.com/"}
       /> */}
 
-      <div className="stateCards">
+      {/* <div className="stateCards">
         <Stateasssig
           img={"public/naruto.jpg"}
           name={"Naruto"}
@@ -80,7 +82,16 @@ function App() {
             "Black Clover follows Asta, a magicless boy in a magical world, pursuing his dream of becoming Wizard King through determination, friendship, and battles."
           }
         />
-      </div>
+      </div> */}
+
+      {/* <ClassStat /> */}
+
+      <Calc operaton={"Addition"} a={1210} b={213}/>
+
+      {/* <Calc operation={"Addition"} a={1000} b={132441} opt={a + b} />
+      <Calc operation={"Subtraction"} a={1000} b={132441} opt={a - b} />
+      <Calc operation={"Multiplication"} a={10} b={123} opt={a * b} />
+      <Calc operation={"Addition"} a={1000} b={132441} opt={a / b} /> */}
     </>
   );
 }
