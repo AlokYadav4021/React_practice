@@ -6,7 +6,8 @@ import StateEx from "./state/stateex";
 import Stateasssig from "./state/Stateassig";
 // import ClassStat from "./state/calssstate";
 // import Calc from "./state/calc";
-import ClassStd from "./classstd";
+// import ClassStd from "./classstd";
+import Addsub from "./state/addsub";
 function App() {
   return (
     <>
@@ -93,7 +94,10 @@ function App() {
       <Calc operation={"Subtraction"} a={1000} b={132441} opt={a - b} />
       <Calc operation={"Multiplication"} a={10} b={123} opt={a * b} />
       <Calc operation={"Addition"} a={1000} b={132441} opt={a / b} /> */}
-      <ClassStd/>
+      {/* <ClassStd/> */}
+      <div className="counter">
+        <Addsub />
+      </div>
     </>
   );
 }

@@ -1,0 +1,18 @@
+h4{
+    height: 40vh;
+    width: 100%;
+    text-align: center;
+   padding-top: 20vh;
+}
+
+.btn{
+    height: 60vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.btn button{
+    height: 40px;
+    width: 200px;
+}
