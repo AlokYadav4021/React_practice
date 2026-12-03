@@ -5,7 +5,8 @@ import Ccards from "./ccards";
 import StateEx from "./state/stateex";
 import Stateasssig from "./state/Stateassig";
 // import ClassStat from "./state/calssstate";
-import Calc from "./state/calc";
+// import Calc from "./state/calc";
+import ClassStd from "./classstd";
 function App() {
   return (
     <>
@@ -86,12 +87,13 @@ function App() {
 
       {/* <ClassStat /> */}
 
-      <Calc operaton={"Addition"} a={1210} b={213}/>
+      {/* <Calc operaton={"Addition"} a={1210} b={213}/> */}
 
       {/* <Calc operation={"Addition"} a={1000} b={132441} opt={a + b} />
       <Calc operation={"Subtraction"} a={1000} b={132441} opt={a - b} />
       <Calc operation={"Multiplication"} a={10} b={123} opt={a * b} />
       <Calc operation={"Addition"} a={1000} b={132441} opt={a / b} /> */}
+      <ClassStd/>
     </>
   );
 }
