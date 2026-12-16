@@ -12,7 +12,8 @@
 // import ArrowComp from "./bind/arrowBind";
 // import CallArrow from "./bind/callArrow";
 // import Counter from "./assignments/counter";
-import Student from "./assignments/student";
+// import Student from "./assignments/student";
+import Fruits from "./assignments/fruits";
 function App() {
   return (
     <>
@@ -108,7 +109,8 @@ function App() {
      {/* <ArrowComp/> */}
      {/* <CallArrow/> */}
  {/* <Counter/> */}
-    <Student/>
+    {/* <Student/> */}
+    <Fruits/>
     </>
   );
 }
