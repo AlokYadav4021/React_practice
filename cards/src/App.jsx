@@ -1,16 +1,17 @@
-import React from "react";
-import Cards from "./cards";
-import "./App.css";
-import Ccards from "./ccards";
-import StateEx from "./state/stateex";
-import Stateasssig from "./state/Stateassig";
+// import React from "react";
+// import Cards from "./cards";
+// import "./App.css";
+// import Ccards from "./ccards";
+// import StateEx from "./state/stateex";
+// import Stateasssig from "./state/Stateassig";
 // import ClassStat from "./state/calssstate";
 // import Calc from "./state/calc";
 // import ClassStd from "./classstd";
 // import Addsub from "./state/addsub";
-import BindMethods from "./bind/bind";
-import ArrowComp from "./bind/arrowBind";
-import CallArrow from "./bind/callArrow";
+// import BindMethods from "./bind/bind";
+// import ArrowComp from "./bind/arrowBind";
+// import CallArrow from "./bind/callArrow";
+import Counter from "./assignments/counter";
 function App() {
   return (
     <>
@@ -104,7 +105,8 @@ function App() {
 
      {/* <BindMethods/> */}
      {/* <ArrowComp/> */}
-     <CallArrow/>
+     {/* <CallArrow/> */}
+     <Counter/>
     </>
   );
 }
