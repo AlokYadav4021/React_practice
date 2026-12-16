@@ -13,7 +13,8 @@
 // import CallArrow from "./bind/callArrow";
 // import Counter from "./assignments/counter";
 // import Student from "./assignments/student";
-import Fruits from "./assignments/fruits";
+// import Fruits from "./assignments/fruits";
+import Cdate from "./assignments/date";
 function App() {
   return (
     <>
@@ -110,7 +111,8 @@ function App() {
      {/* <CallArrow/> */}
  {/* <Counter/> */}
     {/* <Student/> */}
-    <Fruits/>
+    {/* <Fruits/> */}
+    <Cdate/>
     </>
   );
 }
