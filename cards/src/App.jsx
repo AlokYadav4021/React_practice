@@ -11,7 +11,8 @@
 // import BindMethods from "./bind/bind";
 // import ArrowComp from "./bind/arrowBind";
 // import CallArrow from "./bind/callArrow";
-import Counter from "./assignments/counter";
+// import Counter from "./assignments/counter";
+import Student from "./assignments/student";
 function App() {
   return (
     <>
@@ -106,7 +107,8 @@ function App() {
      {/* <BindMethods/> */}
      {/* <ArrowComp/> */}
      {/* <CallArrow/> */}
-     <Counter/>
+ {/* <Counter/> */}
+    <Student/>
     </>
   );
 }
