@@ -15,7 +15,9 @@
 // import Student from "./assignments/student";
 // import Fruits from "./assignments/fruits";
 // import Cdate from "./assignments/date";
-import Layout from "./ass1/layout";
+// import Layout from "./ass1/layout";
+// import Ass from "./assignments/ass";
+import Flname from "./assignments/flname";
 function App() {
   return (
     <>
@@ -114,7 +116,9 @@ function App() {
     {/* <Student/> */}
     {/* <Fruits/> */}
     {/* <Cdate/> */}
-    <Layout/>
+    {/* <Layout/> */}
+    {/* <Ass/> */}
+    <Flname/>
     </>
   );
 }
