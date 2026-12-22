@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.cont{
+height: 90vh;
+width: 100%;
+display: grid;
+grid-template-columns: 1fr 1fr 1fr;
+gap: 20px;
+/* padding-left: 50px; */
+align-items: center;
+justify-items: center;
+}
+
+.cont .caard{
+    height: 90%;
+    width: 80%;
+    border: 1px solid black;
+}
+
+ .caard img{
+    height: 60%;
+    width: 100%;
+    object-fit: cover;
+ }
